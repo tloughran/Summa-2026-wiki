@@ -1,0 +1,408 @@
+{
+  "_meta": {
+    "source": "https://www.youtube.com/playlist?list=PL7JUPOQSdC4Uu_8CzvqTvHt4gptxAl_TV",
+    "scraped_at": "2026-05-02",
+    "scraped_count": 99,
+    "total_episodes": 308,
+    "note": "Direct HTML scrape on 2026-05-02 via urllib (egress allowlist permits youtube.com). Day numbers parsed from title 'Day N' suffix. 99 of 308 days populated. Will be extended via additional scrapes for Days 100+ when needed.",
+    "duplicate_handling": "Day 2 has '(Old)' RiOVlkrm4D0 and '(New)' 6raKHmw0GBc versions; canonical is '(New)' = 6raKHmw0GBc per the title 'Day 2' marker."
+  },
+  "days": {
+    "1": {
+      "id": "TZhIevAkYMQ",
+      "title": "Introduction"
+    },
+    "2": {
+      "id": "6raKHmw0GBc",
+      "title": "(New) Does God Exist?"
+    },
+    "3": {
+      "id": "L3dYmII-tKo",
+      "title": "God's Simplicity & Perfection"
+    },
+    "4": {
+      "id": "OKHMZyqlVxI",
+      "title": "Is God Good?"
+    },
+    "5": {
+      "id": "wSvypzxI6Io",
+      "title": "Is God in Everything?"
+    },
+    "6": {
+      "id": "OhcC9bdKRdI",
+      "title": "Does God Change?"
+    },
+    "7": {
+      "id": "T9KB82N-mmQ",
+      "title": "The Beatific Vision"
+    },
+    "8": {
+      "id": "tnVPg1ylcYQ",
+      "title": "Does God Have a Name?"
+    },
+    "9": {
+      "id": "r8RXqHb0NQw",
+      "title": "What is Truth?"
+    },
+    "10": {
+      "id": "RvAHCXkVF8s",
+      "title": "What is Life?"
+    },
+    "11": {
+      "id": "GMh7rOitq7E",
+      "title": "God's Love"
+    },
+    "12": {
+      "id": "xT_t6T5qcR0",
+      "title": "The Certainty of God's Providence"
+    },
+    "13": {
+      "id": "8HYHb5p5sok",
+      "title": "Predestination"
+    },
+    "14": {
+      "id": "W0GY8IST9bE",
+      "title": "Is God Happy?"
+    },
+    "15": {
+      "id": "Yku-MvsXb6s",
+      "title": "The Trinity"
+    },
+    "16": {
+      "id": "gGkyr7ZnWuE",
+      "title": "Is God Personal?"
+    },
+    "17": {
+      "id": "0I4V403xaCs",
+      "title": "Divine Notions"
+    },
+    "18": {
+      "id": "hgLdabgBc2I",
+      "title": "Father & Son"
+    },
+    "19": {
+      "id": "r4Gt7AZ5mAI",
+      "title": "Vindicating the Filioque"
+    },
+    "20": {
+      "id": "zsNjdYxPxUI",
+      "title": "The Gift of God"
+    },
+    "21": {
+      "id": "U8UFIK_dvVs",
+      "title": "Trinitarian Appropriations"
+    },
+    "22": {
+      "id": "xBzEjIj_hTM",
+      "title": "The Father in the Son"
+    },
+    "23": {
+      "id": "xUbJP_NzM4M",
+      "title": "Prime Matter & Quantum Physics"
+    },
+    "24": {
+      "id": "iOVpZidQR8w",
+      "title": "The Creator and the Creation"
+    },
+    "25": {
+      "id": "lOzn755q-3c",
+      "title": "The Nature of Evil"
+    },
+    "26": {
+      "id": "ukXbWYBXvWs",
+      "title": "The Angels"
+    },
+    "27": {
+      "id": "dtBR6GIHAf0",
+      "title": "Angelic Bodies"
+    },
+    "28": {
+      "id": "MJdZwusugTE",
+      "title": "Quantum Motion & Angelic Knowledge"
+    },
+    "29": {
+      "id": "YsUWZdr4vmI",
+      "title": "Smarter Angels"
+    },
+    "30": {
+      "id": "punTtmalEOk",
+      "title": "Secret Thoughts"
+    },
+    "31": {
+      "id": "Zt2mpihpVZM",
+      "title": "Love & Choice"
+    },
+    "32": {
+      "id": "TPvXErGWlcI",
+      "title": "Heavenly Freedom"
+    },
+    "33": {
+      "id": "25r4gE8TXA0",
+      "title": "Fallen Angel"
+    },
+    "34": {
+      "id": "CrhBpHE4e9Q",
+      "title": "Formless Matter"
+    },
+    "35": {
+      "id": "TzA9QvbYKt0",
+      "title": "Genesis"
+    },
+    "36": {
+      "id": "cO5fyPgbOeY",
+      "title": "The Third & Fourth Day"
+    },
+    "37": {
+      "id": "RQQeupc3SZQ",
+      "title": "The Fifth & Sixth Day"
+    },
+    "38": {
+      "id": "EcjAz-2k51I",
+      "title": "Evolution"
+    },
+    "39": {
+      "id": "jcxysQW6KGY",
+      "title": "The Soul"
+    },
+    "40": {
+      "id": "DoMfVZZ-uK4",
+      "title": "Man's Faculties"
+    },
+    "41": {
+      "id": "a0ZOGwbQaMQ",
+      "title": "Understanding & Conscience"
+    },
+    "42": {
+      "id": "hiBtN0bsFow",
+      "title": "Will & Happiness"
+    },
+    "43": {
+      "id": "6Uzop3G0JDY",
+      "title": "Free-will & Phantasm"
+    },
+    "44": {
+      "id": "0YcWjWquMGY",
+      "title": "Epistemological Realism"
+    },
+    "45": {
+      "id": "ifnbjORFtC8",
+      "title": "Self-Understanding"
+    },
+    "46": {
+      "id": "76SVZt34pXo",
+      "title": "Knowledge After Death"
+    },
+    "47": {
+      "id": "ZmhU6Bt_IIw",
+      "title": "Man & Woman"
+    },
+    "48": {
+      "id": "5WcntIsIC48",
+      "title": "The Image of God"
+    },
+    "49": {
+      "id": "Aes1TAePsAM",
+      "title": "Created in Grace"
+    },
+    "50": {
+      "id": "-aLZtoEvAW4",
+      "title": "The Tree of Life"
+    },
+    "51": {
+      "id": "ujvnWh7aeyM",
+      "title": "Innocent Generations"
+    },
+    "52": {
+      "id": "RItuqau4_VY",
+      "title": "Adam's Garden"
+    },
+    "53": {
+      "id": "Pr2vPzmQBdg",
+      "title": "The Divine Governance"
+    },
+    "54": {
+      "id": "i3cwW6-PMJE",
+      "title": "Angelic Instruction"
+    },
+    "55": {
+      "id": "x9FbZAluoJQ",
+      "title": "Angelic Hierarchy"
+    },
+    "56": {
+      "id": "zLqOyOvTh_I",
+      "title": "The Order of Demons"
+    },
+    "57": {
+      "id": "kvN6oGx0GLU",
+      "title": "Angels & Men"
+    },
+    "58": {
+      "id": "KUzDtOdFlr8",
+      "title": "The Assault of Demons"
+    },
+    "59": {
+      "id": "IjpFP2lVLhY",
+      "title": "Energy & Destiny"
+    },
+    "60": {
+      "id": "iSO6jj_Tuzs",
+      "title": "Education"
+    },
+    "61": {
+      "id": "xcOZZNmW-2U",
+      "title": "Volume 2"
+    },
+    "62": {
+      "id": "UZTLwrED2r0",
+      "title": "The Pursuit of Happiness"
+    },
+    "63": {
+      "id": "BBsSFHrESTc",
+      "title": "Friendship in Heaven"
+    },
+    "64": {
+      "id": "iGDxbZ8inUY",
+      "title": "Willful Ignorance"
+    },
+    "65": {
+      "id": "fiFHwWClP_E",
+      "title": "Mindful Willing"
+    },
+    "66": {
+      "id": "bEf6DId1Z4E",
+      "title": "Enjoyment"
+    },
+    "67": {
+      "id": "1TtZOjIlpIc",
+      "title": "Intention & Choice"
+    },
+    "68": {
+      "id": "sGdzNVURWDM",
+      "title": "Counsel & Consent"
+    },
+    "69": {
+      "id": "x_-9Slwv_3s",
+      "title": "Use & Command"
+    },
+    "70": {
+      "id": "0YW3kxz-7bg",
+      "title": "Morality"
+    },
+    "71": {
+      "id": "hQO4yoB9NYE",
+      "title": "Moral Consequences"
+    },
+    "72": {
+      "id": "vyjVGn_W6_I",
+      "title": "Human Emotions"
+    },
+    "73": {
+      "id": "2G5JP9ELugw",
+      "title": "Moral Passions"
+    },
+    "74": {
+      "id": "-rLzr0ysKqo",
+      "title": "Love"
+    },
+    "75": {
+      "id": "12qxDwm2KNM",
+      "title": "Hatred"
+    },
+    "76": {
+      "id": "flzYQD97fKg",
+      "title": "Timeless Delight"
+    },
+    "77": {
+      "id": "fWsuSInij0s",
+      "title": "Delightful Sorrow"
+    },
+    "78": {
+      "id": "n8YXgAYXrzo",
+      "title": "Sorrow & Pain"
+    },
+    "79": {
+      "id": "wskwLdiSgZ4",
+      "title": "Sorrowful Effects"
+    },
+    "80": {
+      "id": "2F6ZkE9AuiU",
+      "title": "Sorrowful Remedies"
+    },
+    "81": {
+      "id": "AQjjElwX1Ek",
+      "title": "Hope"
+    },
+    "82": {
+      "id": "Xi0Ew9jTiN8",
+      "title": "Fear"
+    },
+    "83": {
+      "id": "Ur9eYeAYDGg",
+      "title": "Daring"
+    },
+    "84": {
+      "id": "x8YfRtizOSQ",
+      "title": "Prideful Anger"
+    },
+    "85": {
+      "id": "oGAILxE8En8",
+      "title": "Habits"
+    },
+    "86": {
+      "id": "3b7HO4-HSTQ",
+      "title": "The Subject of Habits"
+    },
+    "87": {
+      "id": "p6xSBLAdK14",
+      "title": "Diminishing Habits"
+    },
+    "88": {
+      "id": "MXRRuRktEmM",
+      "title": "Distinct Habits"
+    },
+    "89": {
+      "id": "gpVgY70sa4g",
+      "title": "Intellectual Virtues"
+    },
+    "90": {
+      "id": "jFzBGdfVgE4",
+      "title": "Moral Virtue"
+    },
+    "91": {
+      "id": "Uj5fGtqzYEk",
+      "title": "Cardinal Virtue"
+    },
+    "92": {
+      "id": "9nZBz_ShKcI",
+      "title": "Theological Virtue"
+    },
+    "93": {
+      "id": "3tnozqdDhpM",
+      "title": "The Virtuous Mean"
+    },
+    "94": {
+      "id": "Byw7JtvkPK8",
+      "title": "Greatest Virtue"
+    },
+    "95": {
+      "id": "buGc3oUGFJE",
+      "title": "The Beatitudes"
+    },
+    "96": {
+      "id": "yBrOpEH-iCM",
+      "title": "Fruits and Vice"
+    },
+    "97": {
+      "id": "FyVf4aqJuOc",
+      "title": "Grave Sin"
+    },
+    "98": {
+      "id": "F7YsEHkIYuo",
+      "title": "Sinful Causes"
+    },
+    "99": {
+      "id": "vzPDphBc0_Y",
+      "title": "Lusts of the World"
+    }
+  }
+}

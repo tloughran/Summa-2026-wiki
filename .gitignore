@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Editor / scratch
+*.swp
+*~
+*.write-test
+
+# Obsidian per-machine state (keep vault content tracked, but not local UI state)
+vault/.obsidian/workspace.json
+vault/.obsidian/workspace-mobile.json
+vault/.obsidian/graph.json
+vault/.obsidian/plugins/*/data.json
+
+# Empty/stub canvas files
+vault/Untitled.canvas
+vault/Untitled*.canvas
